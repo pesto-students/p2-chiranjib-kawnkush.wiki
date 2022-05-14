@@ -15,7 +15,7 @@ When a user enters the URL, below process is initiated by the browser.
 > > > >   3. Browser displays the contents to the user that can be a video, image or html elements etc.
 
 > > > > b.High Level Components of a browser.
-          Let's see below How Broswer renders the response from the Web Server and what are it's components.
+Let's see below How Broswer renders the response from the Web Server and what are it's components.
 ![image](https://user-images.githubusercontent.com/91394678/168430489-6e3b524b-ace6-4dbd-b2bb-ebcbb49b4a56.png)
 
 
