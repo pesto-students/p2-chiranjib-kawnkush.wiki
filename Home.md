@@ -1,16 +1,22 @@
-Welcome to the p2-chiranjib-kawnkush wiki!
+**Welcome to the p2-chiranjib-kawnkush wiki!**
 
-#Week-1 Assignment
+**#Week-1 Assignment**
 
 1.When a user enters an URL in the browser, how does the browser fetch the desiredresult ? 
 Explain this with the below in mind and Demonstrate this by drawing a diagramfor the same.(2-3hours)
 
+When a user enters the URL, below process is initiated by the browser.
+
 ![Screenshot_6](https://user-images.githubusercontent.com/91394678/168429759-2f887202-0013-44cb-873c-758f366f597f.png)
 
-
-
 a.What is the main functionality of the browser?
+  1. Browser collects the information from the webserver and display it to the requested user.
+  2. Browser validates the response data and https code and renders the HTML, CSS and JS.
+  3. Browser displays the contents to the user that can be a video, image or html elements etc.
+
 b.High Level Components of a browser.
+  Let's see below How Broswer renders the response from the Web Server and what are it's components.
+
 c.Rendering engine and its use.d.Parsers (HTML, CSS, etc)
 e.Script Processors
 f.Tree construction
