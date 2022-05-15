@@ -50,6 +50,12 @@ Parsers (HTML, CSS, etc)
 
 ![image](https://user-images.githubusercontent.com/91394678/168481898-4424af88-d146-490a-aa79-4b5f805ed28d.png)
 
+Let's suppose that In our Webpage at this moment the content is comprises of html and css, so in that case what will happen.
+HTML parser will start first from the line <html> as it is incremental, but if there is any <link>, <script> and <style> tag is there then the HTML parsing will stop and it will then parse the CSS or JS first, after css is download then HTML parsing 
+will again fetch by the engine, until any other <link>, <script> and <style> tag in between the files.
+After successfull parsing we will have a complete render tree with HTML DOM and CSSOM, then the layout will hapen and then painting on screen starts.
+
+![image](https://user-images.githubusercontent.com/91394678/168482317-b62d86b6-de1e-483d-8ff5-197eeb147529.png)
 
 Script Processors
 
@@ -58,13 +64,6 @@ Tree construction
 Order of script processing
 
 Layout and Painting
-
-
-
-
-
-
-
 
 
 
