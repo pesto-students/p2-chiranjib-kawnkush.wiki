@@ -26,7 +26,10 @@ Browser Engine
 It acts as a bridge between the user and the Rendering engine, and also takes up the input request from the user and sent it to the rendering engine to process it.
 
 Rendering Engine
+
 It process and interprets the HTML, XML, CSS, and JS code along with the attached images, videos, gifs, etc files and put them into the UI screen by sending it through the Browser engine.
+![image](https://user-images.githubusercontent.com/91394678/168480675-6c252eff-d6eb-4c7b-a89f-fefc7042c872.png)
+
 
 Networking
 This handles all the HTTPS, HTTP, and FTP calls and also looks for security issues.
